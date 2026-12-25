@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><title>Neon Bike Ride source</title><body style="margin:0;background:#07070e;display:flex;justify-content:center"><style>canvas{height:100vh}</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.186.1/examples/jsm/"}}</script>
+<script type="module" src="./city.js"></script>
+<script type="module">let st=10;addEventListener('keydown',e=>{if(/^[0-9]$/.test(e.key))st=+e.key||10;});const G=await make(720,1280);window.__frames=0;(function loop(n){G.frame(1.5+n/1000%36,{st,raw:1});window.__frames++;requestAnimationFrame(loop);})(0);</script>
