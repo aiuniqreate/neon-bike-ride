@@ -1,0 +1,17 @@
+THE NEON PROMPT (paste into Claude, attach the "source" folder if you want this exact city)
+
+Build one HTML file with three.js, 9:16. A motorbike rides down a neon city street at night. The camera chases it from low behind, bike on the right third. Arrow keys steer. Keep it at 60 fps.
+
+Build the look in this order and show me a screenshot after each step:
+1. High-poly models: rounded bike, rider, cars and buildings, no plain boxes
+2. PBR textures: colour, normal and roughness maps for asphalt, concrete, metal, rubber, leather
+3. Emissive maps: every sign, window and shopfront gives its own light
+4. Image-based lighting: capture the street in a cube camera and light the bike with it
+5. Soft shadows: a soft contact shadow under the bike
+6. Planar reflection: mirror the street in the road
+7. Roughness map: break the mirror into puddles and damp asphalt
+8. Atmospheric fog: far buildings fade into purple haze
+9. GPU particles: rain, tyre spray, ripples in the puddles
+10. Bloom + ACES: only the lights glow, then ACES filmic tone mapping
+
+After step 10, look at your own screenshot, name the 3 weakest things and fix them. Repeat twice.

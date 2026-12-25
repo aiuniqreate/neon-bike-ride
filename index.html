@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Neon Bike Ride by AIUNIQreate</title>
+<meta name="description" content="Ride a neon city and switch on 10 graphics words, one by one. Free code and 3D models.">
+<base href="source/">
+<style>body{margin:0;background:#07070e;overflow:hidden;font:600 15px system-ui,sans-serif;color:#fff;display:flex;justify-content:center}canvas{height:100vh;width:auto;display:block}#p{position:fixed;left:16px;top:16px;display:flex;flex-direction:column;gap:6px}button{all:unset;cursor:pointer;padding:7px 12px;border-radius:9px;background:#ffffff14}button.on{background:#c6ff3d;color:#111}button:focus-visible{outline:2px solid #fff}#h{opacity:.65;font-weight:500;max-width:210px;margin-top:6px}#l{position:fixed;inset:0;display:grid;place-items:center;background:#07070e}@media(max-width:760px){#p{gap:3px;font-size:12px}#h{display:none}}#k{position:fixed;right:16px;bottom:16px;display:flex;gap:8px;font-size:13px}#k a{color:#fff;text-decoration:none;padding:8px 12px;border-radius:9px;background:#ffffff1f}canvas{touch-action:none}</style>
+<div id="p"></div><div id="l">Building the city...</div>
+<div id="k"><a href="https://github.com/aiuniqreate/neon-bike-ride">Get the free kit</a><a href="https://instagram.com/aiuniqreate">@aiuniqreate</a></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.186.1/examples/jsm/"}}</script>
+<script type="module" src="city.js"></script>
+<script type="module">const W=["High-poly models", "PBR textures", "Emissive maps", "Image-based lighting", "Soft shadows", "Planar reflection", "Roughness map", "Atmospheric fog", "GPU particles", "Bloom + ACES"],p=document.getElementById('p');let st=10,x=0,vx=0,t0=0;const key={};
+W.forEach((w,i)=>{const b=document.createElement('button');b.textContent=(i+1)+'  '+w;b.onclick=()=>set(i+1);p.append(b);});const h=document.createElement('div');h.id='h';h.textContent='Keys 1 to 0 switch the words on. Left and right arrows steer.';p.append(h);
+function set(n){st=n;[...p.querySelectorAll('button')].forEach((b,i)=>b.classList.toggle('on',i<n));}
+addEventListener('keydown',e=>{if(/^[0-9]$/.test(e.key))set(+e.key||10);key[e.key]=1;if(e.key.startsWith('Arrow'))e.preventDefault();});addEventListener('keyup',e=>key[e.key]=0);
+const M=matchMedia('(pointer:coarse)').matches;if(M)h.textContent='';addEventListener('pointerdown',e=>{if(e.target.tagName=='CANVAS')key[e.clientX<innerWidth/2?'ArrowLeft':'ArrowRight']=1;});for(const n of ['pointerup','pointercancel'])addEventListener(n,()=>{key.ArrowLeft=key.ArrowRight=0;});
+try{const G=await make(M?540:720,M?960:1280);set(10);document.getElementById('l').remove();let last=performance.now(),t=1.5;window.__frames=0;
+(function loop(n){const dt=Math.min(.05,(n-last)/1000);last=n;t+=dt;if(t>38)t=1.5;vx+=(((key.ArrowRight||0)-(key.ArrowLeft||0))*6-vx)*Math.min(1,dt*5);x=Math.max(-1.7,Math.min(1.7,x+vx*dt));G.frame(t,{st,x:.25+x,raw:1});window.__frames++;requestAnimationFrame(loop);})(last);}
+catch(e){document.getElementById('l').textContent='This needs a browser with WebGL 2. '+e.message;throw e;}</script></html>
