@@ -2,7 +2,7 @@
 
 **Ten graphics words that take a three.js scene from grey clay to a rainy neon street. Switch them on one at a time and watch each one work.**
 
-![A motorbike riding through a rainy neon street, rendered in the browser](media/hero.jpg)
+![A motorbike in a rainy neon street, with a small picture of the plain grey version it started from](media/hero.jpg)
 
 ### [▶ Ride it in your browser](https://aiuniqreate.github.io/neon-bike-ride/) · [⬇ Download the kit (9 MB zip)](https://github.com/aiuniqreate/neon-bike-ride/raw/main/neon-bike-ride.zip)
 
@@ -37,6 +37,8 @@ Nothing to install. The HTML file works offline.
 
 - **It is a ride you can steer, not a full game.** There is no score and there are no crashes. Add them, or ask Claude to.
 - **The prompt alone gives a different result each time.** This scene took many rounds with Claude Opus 5.6, not one prompt. For this exact city, give Claude the `source` folder together with [PROMPT.txt](PROMPT.txt).
+
+**Want this look on your own scene?** Install the free Claude skill: [make-3d-look-real](https://github.com/aiuniqreate/make-3d-look-real).
 
 ## What is inside
 
