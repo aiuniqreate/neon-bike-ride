@@ -62,4 +62,8 @@ To run the source: open a terminal in `source/`, type `python3 -m http.server`, 
 
 More free kits: [@aiuniqreate on Instagram](https://instagram.com/aiuniqreate). Made something with this? Tag me.
 
-Want a playable 3D demo or launch visuals for your product? [Start a project](https://aiuniqreate.apps.grok.bot/#brief).
+⭐ **Star this repo** to keep it, and [**follow @aiuniqreate**](https://github.com/aiuniqreate) to get the next one.
+
+More free worlds: [Snow Rally](https://github.com/aiuniqreate/snow-rally) · [Volcano Rally](https://github.com/aiuniqreate/volcano-rally)
+
+Want something like this for your product? [**Start your project**](https://aiuniqreate.github.io/#brief)
