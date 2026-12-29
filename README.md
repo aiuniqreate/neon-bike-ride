@@ -52,6 +52,16 @@ Nothing to install. The HTML file works offline.
 
 To run the source: open a terminal in `source/`, type `python3 -m http.server`, then open http://localhost:8000.
 
+## Used it? Give credit
+
+Post what you made and tag [@aiuniqreate](https://instagram.com/aiuniqreate). I love seeing them. Please add this line to your post or project:
+
+```
+Made with Neon Bike Ride by AIUNIQreate: https://github.com/aiuniqreate/neon-bike-ride
+```
+
+If you copy the code or models, the licence says you must keep the AIUNIQreate copyright notice. The AIUNIQreate name and logo are not free to use as your own.
+
 ## Licence and credits
 
 - Our code, Blender scripts, prompt and 3D models: [MIT](LICENSE). Use them in personal or paid projects and keep the licence notice. The AIUNIQreate name and logo are not included.
@@ -64,6 +74,6 @@ More free kits: [@aiuniqreate on Instagram](https://instagram.com/aiuniqreate). 
 
 ⭐ **Star this repo** to keep it, and [**follow @aiuniqreate**](https://github.com/aiuniqreate) to get the next one.
 
-More free worlds: [Snow Rally](https://github.com/aiuniqreate/snow-rally) · [Volcano Rally](https://github.com/aiuniqreate/volcano-rally)
+More free worlds: [Snow Rally](https://github.com/aiuniqreate/snow-rally) · [Volcano Rally](https://github.com/aiuniqreate/volcano-rally) · [One Cat, Ten Styles](https://github.com/aiuniqreate/one-cat-ten-styles)
 
 Want something like this for your product? [**Start your project**](https://aiuniqreate.github.io/#brief)
